@@ -1,0 +1,28 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Big data folders
+test2017/
+train_3/
+val2017/
+content_data/
+style_data/
+static/uploads/
+experiments/
+experiment/
+
+# Zip files
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Kaggle/temp
+CHANDRAKAR/
